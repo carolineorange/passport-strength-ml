@@ -21,7 +21,10 @@ The train/test split is random across country-years, so the same country can app
 
 ## Data
 
-- `data/GDP.csv`, `data/employment.csv`, `data/education.csv`: World Bank World Development Indicators
+- World Bank, World Development Indicators, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Files are unmodified downloads:
+  - `data/GDP.csv`: The World Bank: GDP per capita (current US$): national accounts data from the World Bank and OECD
+  - `data/employment.csv`: The World Bank: Employment to population ratio, 15+, total (%): modeled ILO estimate, International Labour Organization
+  - `data/education.csv`: The World Bank: School enrollment, tertiary (% gross): UNESCO Institute for Statistics
 - Henley Passport Index: **not included**. To run the notebook, supply `data/henleypassportindex.csv` with `COUNTRY`, `YEAR` and `ACCESS TO COUNTRIES` columns.
 
 ## Running it
